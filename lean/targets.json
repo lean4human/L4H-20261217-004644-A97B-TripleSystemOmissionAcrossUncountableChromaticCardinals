@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-004644-A97B-TripleSystemOmissionAcrossUncountableChromaticCardinals",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "91ae60f58e210226abbe8dc26bfa28a165b7c2c1252a6745478ab78d387d8f68",
+      "source": {
+        "revision": "deb243ba0c4fd34d1f4e2f75beb87c37d4cf22c0",
+        "path": "README.md",
+        "sha256": "834e2117402d5c43824b9c326011e28ddb4acd0c1d43f0198d711fe1512e7b3b",
+        "authors": [
+          "Paul Erdős",
+          "Fred Galvin",
+          "András Hajnal"
+        ],
+        "locator": "Some of Paul’s Favorite Problems (1999), Item 7.94(c), printed p. 14, scan PDF p. 9.",
+        "prior_credit": "Eric Li proves the transfer in Corollary 7.2, part (3), using the exact spectrum dichotomy in Corollary 7.1."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\kappa$ and $\\lambda$ be arbitrary uncountable cardinals and let $S$ be a finite triple system. If some triple system of chromatic number exactly $\\kappa$ omits $S$, must some triple system of chromatic number exactly $\\lambda$ omit $S$?",
+          "title": "Transfer of finite triple system omission across uncountable chromatic cardinals",
+          "value": "This question asks whether omission at one uncountable chromatic cardinal extends to every prescribed uncountable chromatic cardinal."
+        },
+        "zh": {
+          "statement": "设 $\\kappa$ 和 $\\lambda$ 是任意两个不可数基数，$S$ 是有限三元组系。若存在色数恰为 $\\kappa$ 且避开 $S$ 的三元组系，是否一定存在色数恰为 $\\lambda$ 且避开 $S$ 的三元组系？",
+          "title": "避开有限三元组系时色数在不可数基数之间的转移",
+          "value": "这道题问在某个不可数色数下可避开的有限禁形，是否在每个指定的不可数色数下都可避开。"
+        }
+      }
+    }
+  }
 }
